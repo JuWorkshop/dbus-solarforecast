@@ -1,5 +1,6 @@
 
-![Forecast page](forecast_page.png)
+[![Forecast page](forecast_page.png)](forecast_page.png)
+
 
 # dbus-solarforecast
 
