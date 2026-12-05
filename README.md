@@ -1,3 +1,6 @@
+
+![Forecast page](forecast_page.png)
+
 # dbus-solarforecast
 
 PV production forecast for Victron Venus OS, with a gui-v2 page. No Node-RED needed.
@@ -8,8 +11,6 @@ PV production forecast for Victron Venus OS, with a gui-v2 page. No Node-RED nee
 
 The **Forecast** page appears under **Settings → Integrations → UI Plugins → Forecast**, on the GX screen,
 in the LAN Remote Console and on VRM. It shows hourly curves, daily bars and today/tomorrow totals.
-
-![Forecast page](forecast_page.png)
 
 Requires gui-v2 **v1.3.22 to v1.3.99**. This was tested on Venus OS v3.85 (gui-v2 1.3.22) and v3.86 (gui-v2 1.3.29).
 
